@@ -1205,10 +1205,6 @@ button {
   gap: 32px;
 }
 
-.reception-spacer {
-  margin-top: 32px;
-}
-
 .function-card {
   display: flex;
   flex-direction: column;

@@ -62,18 +62,15 @@ export default function CelebrationsTimeline() {
             </div>
 
             <div
-              className={`functions-grid ${day.singleCard ? 'single-card-grid' : ''}`}
+              className={`functions-grid ${day.singleCard && !day.finaleEvent ? 'single-card-grid' : ''}`}
             >
               {day.events.map((event) => (
                 <CeremonyCard key={event.id} event={event} />
               ))}
-            </div>
-
-            {day.finaleEvent && (
-              <div className="functions-grid single-card-grid reception-spacer">
+              {day.finaleEvent && (
                 <CeremonyCard event={day.finaleEvent} />
-              </div>
-            )}
+              )}
+            </div>
           </div>
         ))}
       </div>
